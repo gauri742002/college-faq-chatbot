@@ -1,0 +1,162 @@
+{
+  "college_name": "ABC Engineering College",
+  "intents": [
+    {
+      "tag": "greeting",
+      "description": "Student says hello or starts conversation",
+      "examples": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "namaste"
+      ],
+      "responses": [
+        "Hello! Welcome to ABC Engineering College helpdesk. How can I help you today?",
+        "Hi there! I can help you with admissions, fees, courses, exams, hostel and more. What would you like to know?",
+        "Hey! Ask me anything about our college."
+      ]
+    },
+    {
+      "tag": "admission",
+      "description": "Questions about how to get admitted to the college",
+      "examples": [
+        "how to apply for admission",
+        "what is the admission process",
+        "admission last date",
+        "how do I get admission",
+        "what are the eligibility criteria"
+      ],
+      "responses": [
+        "Admissions are open from June to August every year. You need to fill the online form at our website, submit your 12th marksheet, and appear for counselling. Minimum 60% marks in PCM required."
+      ]
+    },
+    {
+      "tag": "fees",
+      "description": "Questions about tuition fees and payment",
+      "examples": [
+        "what is the fee structure",
+        "how much is the tuition fee",
+        "fees per semester",
+        "total course fees",
+        "when to pay fees"
+      ],
+      "responses": [
+        "The tuition fee is Rs. 85,000 per year for B.Tech. Fees can be paid semester-wise. Scholarships are available for meritorious and economically weaker students."
+      ]
+    },
+    {
+      "tag": "courses",
+      "description": "Questions about available courses and departments",
+      "examples": [
+        "what courses are offered",
+        "which departments are available",
+        "list of programs",
+        "do you have computer science",
+        "what branches are there"
+      ],
+      "responses": [
+        "We offer B.Tech in CSE, ECE, ME, CE, and EE. We also have M.Tech and MBA programs. BCA and MCA are offered in the science department."
+      ]
+    },
+    {
+      "tag": "timetable",
+      "description": "Questions about class schedule and timing",
+      "examples": [
+        "what is the class timetable",
+        "when do classes start",
+        "lecture timings",
+        "college hours",
+        "what time do classes begin"
+      ],
+      "responses": [
+        "College hours are 9:00 AM to 4:30 PM, Monday to Saturday. First lecture starts at 9:00 AM. Lunch break is from 1:00 PM to 1:45 PM. Timetables are shared by your respective department at the start of each semester."
+      ]
+    },
+    {
+      "tag": "exams",
+      "description": "Questions about exams, results and academic calendar",
+      "examples": [
+        "when are the exams",
+        "exam schedule",
+        "when will results come",
+        "how many exams per semester",
+        "internal assessment dates"
+      ],
+      "responses": [
+        "We have 2 internal exams (mid-sem) and 1 end-semester exam per subject. End-sem exams are held in November and May. Results are declared within 30 days on the college portal."
+      ]
+    },
+    {
+      "tag": "hostel",
+      "description": "Questions about hostel and accommodation",
+      "examples": [
+        "is hostel available",
+        "hostel fees",
+        "separate hostel for girls",
+        "hostel facilities",
+        "can I stay in campus"
+      ],
+      "responses": [
+        "Yes, separate hostels are available for boys and girls on campus. Hostel fees are Rs. 45,000 per year including mess charges. Facilities include Wi-Fi, laundry, and 24/7 security."
+      ]
+    },
+    {
+      "tag": "library",
+      "description": "Questions about library timings and resources",
+      "examples": [
+        "library timings",
+        "when is the library open",
+        "how many books can I borrow",
+        "does the library have online access",
+        "library facilities"
+      ],
+      "responses": [
+        "The library is open from 8:00 AM to 8:00 PM on weekdays, and 9:00 AM to 5:00 PM on Saturdays. Students can borrow up to 3 books for 14 days. We also have access to NPTEL and IEEE digital libraries."
+      ]
+    },
+    {
+      "tag": "placement",
+      "description": "Questions about campus placements and job opportunities",
+      "examples": [
+        "what is the placement record",
+        "which companies come for recruitment",
+        "average placement package",
+        "how to register for placements",
+        "placement cell details"
+      ],
+      "responses": [
+        "Our placement record is 85% for the batch of 2024. Top recruiters include TCS, Infosys, Wipro, L&T, and Amazon. Average package is 4.5 LPA and highest is 18 LPA. Register with the placement cell in your 7th semester."
+      ]
+    },
+    {
+      "tag": "contact",
+      "description": "Questions about how to contact the college",
+      "examples": [
+        "college phone number",
+        "email address of college",
+        "how to contact admin office",
+        "college address",
+        "who to contact for queries"
+      ],
+      "responses": [
+        "You can reach us at: Phone: +91-9876543210, Email: info@abcengineering.edu.in, Address: ABC Engineering College, Sector 12, Kanpur, UP - 208001. Office hours: 9 AM to 5 PM, Monday to Saturday."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "description": "For any question not related to college",
+      "examples": [
+        "tell me a joke",
+        "what is the weather",
+        "who is the prime minister",
+        "play music",
+        "what is 2 plus 2"
+      ],
+      "responses": [
+        "I'm sorry, I can only answer questions related to ABC Engineering College. Please ask about admissions, fees, courses, exams, hostel, library, placements, or contact info.",
+        "That's outside my scope! I'm here to help with college-related queries only. Try asking about fees, admissions, or exams."
+      ]
+    }
+  ]
+}
